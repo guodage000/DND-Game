@@ -60,6 +60,18 @@ dialog{width:min(490px,calc(100% - 28px));padding:22px 24px;color:var(--text);bo
 @media(pointer:coarse),(max-width:700px){.world-screen[data-explore] .touch-controls{display:flex}.world-bottom span{font-size:9px}.world-top span{font-size:10px}.map-pin{width:33px;height:33px}.map-pin span{width:23px;height:23px}}
 @media(max-width:700px){.home{padding-top:14px}.hero{min-height:385px}.hero-art{object-position:70% 33%}.hero::before{background:linear-gradient(0deg,#11171c 3%,#11171cee 30%,#11171c60 70%,#10151c06 94%)}.scene-banner{padding:10px 12px}.scene-body{padding:11px 13px 17px}.assistant-panel{bottom:9px}.assistant-messages{max-height:31vh}}
 
+.adventure{width:min(1170px,calc(100% - 36px));padding-top:12px}.adventure .game-grid{display:block}.adventure .stage{border-color:#7b6046}
+.world-screen{aspect-ratio:auto;min-height:0}.world-viewport{position:relative;overflow:hidden;aspect-ratio:480/260}.world-viewport canvas{height:100%}
+.world-top{right:auto;flex-wrap:wrap;max-width:64%;justify-content:start}.world-top span:last-child{color:#e8baae}.world-tools{position:absolute;right:11px;top:10px;display:flex;gap:4px}.world-tools .ghost,#assistantToggle{background:#171619df;border:1px solid #b794625e;color:#f4dbb6;padding:3px 8px;min-height:29px;font-size:11px}.world-tools .ghost:hover{background:#61452e}
+.world-bottom{bottom:9px;z-index:1}.world-screen[data-dock] .world-bottom{bottom:auto;top:47px;justify-content:start}.world-screen[data-dock] .touch-controls{display:none}
+.rpg-dock{position:absolute;z-index:2;left:12px;right:12px;bottom:12px;max-width:950px;margin-inline:auto;overflow:auto;max-height:51%;background:linear-gradient(120deg,#1d1815f9,#171b21f5);border:1px solid #b18e61;border-radius:6px;box-shadow:0 5px 28px #03070ca8}
+.rpg-dock .scene-banner{padding:7px 14px 5px;border:0;background:none}.rpg-dock .scene-banner h1{font-size:clamp(19px,2.5vw,31px);margin-top:3px}.rpg-dock .scene-banner .eyebrow{display:none}.rpg-dock .scene-body{padding:2px 13px 9px}.rpg-dock .scene-body:empty{display:none}.rpg-dock .choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.rpg-dock .choice-label{display:none}.rpg-dock .choice{min-height:35px;padding:4px 6px;gap:6px;background:#34291f}.rpg-dock .choice b{font-size:12px}.rpg-dock .choice small{font-size:10px}.rpg-dock .num{width:19px;height:19px}.rpg-dock .arrow{font-size:15px}.rpg-dock .requirements{margin-top:5px}.rpg-dock .roll-box,.rpg-dock .ending{margin:0}.rpg-dock #storyToggle{padding:3px 7px;min-height:28px;font-size:10px}
+.rpg-dialogue{display:flex;align-items:center;gap:10px}.dialogue-portrait{display:block!important;width:64px!important;height:64px!important;flex:none;border:1px solid #987650;background:#33291f;image-rendering:pixelated}.line-content{min-width:0}.speaker{color:#f2be82;font-size:11px;letter-spacing:.1em}.line-content p{font-size:14px;line-height:1.65}.line-actions{display:flex;justify-content:end;gap:5px;margin-top:5px}.line-actions .primary,.line-actions .ghost{min-height:29px;padding:3px 8px}.rpg-dock [data-battle] .battle-head{margin:0;padding:3px 6px;background:#271e1a}.rpg-dock [data-battle] .meter{height:4px;margin:2px 0}.rpg-dock [data-battle] .intent{margin-top:2px;font-size:11px}.rpg-dock [data-battle] .battle-log{max-height:2em;font-size:10px;margin:3px 0}.rpg-dock [data-battle] .choice{min-height:34px}.rpg-dock [data-battle] .choices{margin-top:5px}.rpg-dock [data-battle] .choice small{font-size:9px}
+.map-pin[data-enemy] span{border-color:#f59879;background:#583129;box-shadow:0 0 16px #e96c527a}.map-pin[data-enemy][data-near] span,.map-pin[data-enemy]:hover span{background:#8b4840}.sheet .side{display:grid;grid-template-columns:1fr 1fr}.sheet .save-note{grid-column:1/-1}.sheet .side-card{background:#1e1713}
+@media(min-width:701px){.world-screen[data-explore]{padding-bottom:85px}.world-screen[data-combat]{padding-bottom:111px}.world-screen[data-explore] .world-bottom{justify-content:start}.world-screen[data-explore] .rpg-dock{max-width:740px}.world-screen[data-explore] .world-bottom{z-index:3;bottom:3px}.world-screen[data-explore] .world-bottom span{font-size:9px;padding:1px 4px}}
+@media(max-width:700px){.adventure{width:calc(100% - 16px)}.world-viewport{aspect-ratio:480/310}.world-viewport>canvas{position:absolute;top:8%;height:84%}.world-viewport .map-targets{top:8%;bottom:8%}.world-top{left:7px;top:5px;gap:3px;max-width:62%}.world-top span{padding:2px 3px;font-size:8px}.world-tools{top:5px;right:6px;gap:2px}.world-tools .ghost,#assistantToggle{padding:2px 5px;min-height:24px;font-size:9px}.world-screen[data-dock] .world-bottom{top:32px}.rpg-dock{position:relative;max-height:none;left:auto;right:auto;bottom:auto;margin:-27px 5px 5px;z-index:2}.rpg-dock .scene-banner{padding:5px 8px 3px}.rpg-dock .scene-body{padding:2px 7px 6px}.rpg-dock .choice b,.line-content p{font-size:12px}.dialogue-portrait{width:48px!important;height:48px!important}.rpg-dock .roll-box{margin-top:0}.touch-controls{bottom:33px;z-index:3}}
+@media(max-width:360px){.rpg-dock .choices{grid-template-columns:1fr}.rpg-dock [data-battle] .choices{grid-template-columns:1fr 1fr}.sheet .side{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -90,24 +102,32 @@ dialog{width:min(490px,calc(100% - 28px));padding:22px 24px;color:var(--text);bo
   <div class="game-grid">
     <article class="stage">
       <div class="world-screen" id="worldScreen">
+        <div class="world-viewport" id="worldViewport">
         <canvas id="world" width="960" height="520" aria-label="可探索的像素场景"></canvas>
         <div class="world-shade" aria-hidden="true"></div>
-        <div class="world-top"><span id="worldArea"></span><span id="worldMode"></span></div>
+        <div class="world-top"><span id="worldArea"></span><span id="worldMode"></span><span id="healthHUD"></span></div>
+        <div class="world-tools"><button class="ghost" id="worldJournal" type="button">手记</button><button class="ghost" id="characterButton" type="button">角色</button><button class="ghost" id="assistantToggle" type="button" aria-controls="assistantPanel" aria-expanded="false">✧ 灯灵</button></div>
         <div id="mapTargets" class="map-targets"></div>
         <div class="world-bottom"><span id="worldHint">WASD 或方向键移动 · E 互动</span></div>
         <div class="touch-controls" id="touchControls" aria-label="移动与互动">
           <div class="pad"><button type="button" data-move="up" aria-label="上移">↑</button><button type="button" data-move="left" aria-label="左移">←</button><button type="button" data-move="down" aria-label="下移">↓</button><button type="button" data-move="right" aria-label="右移">→</button></div>
           <button id="interactButton" class="interact" type="button">互动</button>
         </div>
+        </div>
+        <div class="rpg-dock" id="rpgDock">
+          <header class="scene-banner" id="banner"><div><div class="eyebrow" id="location"></div><h1 id="sceneTitle" tabindex="-1"></h1></div><button class="ghost" id="storyToggle" type="button" hidden>回看对话</button></header>
+          <div class="scene-body" id="sceneBody"></div>
+        </div>
       </div>
-      <header class="scene-banner" id="banner"><div><div class="eyebrow" id="location"></div><h1 id="sceneTitle" tabindex="-1"></h1></div><button class="ghost" id="assistantToggle" type="button" aria-controls="assistantPanel" aria-expanded="false"><span aria-hidden="true">✧</span> 问灯灵</button></header>
-      <div class="scene-body" id="sceneBody"></div>
     </article>
-    <aside class="side" aria-label="角色状态">
+    <dialog class="sheet" id="character" aria-label="角色状态">
+      <aside class="side">
       <section class="side-card" id="stats"></section>
       <section class="side-card" id="clues"></section>
       <div class="save-note" id="saveNote"></div>
-    </aside>
+      </aside>
+      <form method="dialog" class="actions"><button class="secondary dialog-close">返回场景</button></form>
+    </dialog>
   </div>
 </main>
 <section id="assistantPanel" class="assistant-panel" aria-labelledby="assistantTitle" hidden>
@@ -123,7 +143,8 @@ dialog{width:min(490px,calc(100% - 28px));padding:22px 24px;color:var(--text);bo
   <li><b>灵感。</b>开局有 1 点灵感。接受检定结果前，可以花 1 点重掷并采用新结果。</li>
   <li><b>战斗。</b>每次行动后敌人会行动，除非它已被击败。留意敌人的预兆，用防御挡重击。喝药和职业绝招也占用一回合。</li>
   <li><b>生命。</b>生命归零会倒下。你可以回到本次战斗或检定前。</li>
-  <li><b>探索。</b>用 WASD 或方向键移动，靠近菱形标记后按 E 互动。也可直接点场景标记、使用触控方向键或按剧情选项的数字键。</li>
+  <li><b>对话。</b>按空格或点击「继续」推进。读完后可用数字键选行动，也能点击场景标记。</li>
+  <li><b>探索。</b>用 WASD 或方向键移动，靠近标记后按 E 互动。红色标记会进入战斗。</li>
   <li><b>灯灵。</b>问它「给我提示」「查看线索」，也可以说「选择二」。支持语音识别的浏览器会显示语音按钮。</li>
   <li><b>存档。</b>在同一浏览器里重新打开游戏，可以从自动存档继续。</li>
 </ul><form method="dialog" class="actions"><button class="primary dialog-close">回到冒险</button></form></dialog>
@@ -310,8 +331,25 @@ const SCENES = {
 const ENEMIES = {
   sentry:{name:'溺水哨兵',hp:16,ac:11,attack:3,weak:[2,4],heavy:[5,8],win:'dockSafe',warn:['它屈起湿透的手指，试探着向你探来。','它双臂举过头顶，下一击会更重。']},
   warden:{name:'钟门石卫',hp:20,ac:12,attack:3,weak:[3,5],heavy:[6,9],win:'bellPass',warn:['它借石柱发力，准备用角掀开你。','它伏低身子，石质的肩膀绷得咔咔响。']},
-  echo:{name:'铜钟的影子',hp:26,ac:13,attack:4,weak:[3,6],heavy:[7,10],win:'aftermath',warn:['它模仿你的动作，伸手抓向你的喉间。','它攒紧一把黑雾。下一击会卷过整个钟室。']}
+  echo:{name:'铜钟的影子',hp:26,ac:13,attack:4,weak:[3,6],heavy:[7,10],win:'aftermath',warn:['它模仿你的动作，伸手抓向你的喉间。','它攒紧一把黑雾。下一击会卷过整个钟室。']},
+  hound:{name:'雾巷猎犬',hp:11,ac:10,attack:2,weak:[1,3],heavy:[4,5],win:'square',reward:{hp:4,potions:1,flags:['hound']},rewardText:'店主替你包扎了伤口，送来一瓶治疗药水。',warn:['它从货箱下钻出来，盯着你的靴子。','它伏下前爪，蓄势扑来。']},
+  grasp:{name:'缚缆河灵',hp:15,ac:11,attack:3,weak:[2,4],heavy:[5,6],win:'quay',reward:{hp:6,flags:['grasp']},rewardText:'你从浮筏上取回绷带，恢复最多 6 点生命。',warn:['湿绳从木板缝里绕上来。','几股缆绳绷紧，准备横扫木桥。']},
+  acolyte:{name:'铜面巡守',hp:18,ac:12,attack:3,weak:[2,5],heavy:[5,8],win:'stairs',reward:{inspiration:1,recharge:true,flags:['acolyte']},rewardText:'你从铜面下取出一枚温热的符石，补充绝招和 1 点灵感。',warn:['它把断枪转了半圈，试探你的脚步。','它低头压枪，准备冲刺。']},
+  ringer:{name:'负钟人',hp:20,ac:12,attack:3,weak:[3,5],heavy:[6,8],win:'bellPass',reward:{hp:8,flags:['ringer','weakened']},rewardText:'你在钟座旁恢复最多 8 点生命，钟影也失去了一部分力量。',warn:['小钟在它背上摇晃，一声也没响。','它抬起小钟，准备把钟口朝向你。']}
 };
+
+const roadFights = {
+  square:['hound','帮店主赶走雾巷猎犬','支线战斗 · 包扎与治疗药水'],
+  quay:['grasp','为搁浅的浮筏解围','支线战斗 · 取回绷带'],
+  stairs:['acolyte','调查廊柱间的铜面巡守','支线战斗 · 恢复绝招与灵感'],
+  bellPass:['ringer','迎战背着小钟的守卫','支线战斗 · 恢复生命并削弱钟影']
+};
+function roadEncounters(state) {
+  const encounter=roadFights[state.scene];
+  if(!encounter||state.flags[encounter[0]]) return [];
+  const [id,title,note]=encounter;
+  return [fight(title,id,note)];
+}
 
 
 const $ = id => document.getElementById(id);
@@ -386,6 +424,7 @@ function apply(effect) {
 
 function enter(scene, notice = '') {
   state.scene = scene;
+  state.dialoguePage = 0;
   state.battle = null;
   state.roll = null;
   state.notice = notice;
@@ -399,7 +438,7 @@ function begin(name) {
   const c = CLASSES[selection];
   state = {
     version:1,classId:selection,name:name || c.defaultName,scene:'inn',chapter:1,hp:c.hp,
-    charge:1,potions:2,inspiration:1,clues:['letter'],flags:{},log:[],roll:null,battle:null,notice:'',checkpoint:null
+    charge:1,potions:2,inspiration:1,clues:['letter'],flags:{},log:[],roll:null,battle:null,notice:'',checkpoint:null,dialoguePage:0
   };
   record('收到来自河底的信',CLUES.letter[1]);
   presentAdventure();
@@ -436,11 +475,12 @@ function renderRoster() {
 
 function currentOptions() {
   const options = SCENES[state.scene].options;
-  return (typeof options === 'function' ? options(state) : options || []).filter(option => option.show !== false);
+  const listed=(typeof options === 'function' ? options(state) : options || []).filter(option => option.show !== false);
+  return listed.concat(roadEncounters(state));
 }
 
 function take(index) {
-  if (state.roll || state.battle) return;
+  if (state.roll || state.battle || storyIsOpen()) return;
   const option = currentOptions()[index];
   if (!option) return;
   if (option.check) {
@@ -556,7 +596,8 @@ function battleAction(action) {
     effect.defeated = true;
     showBattleAnimation(effect);
     record('战胜'+enemy.name,messages[0]);
-    enter(enemy.win,messages[0]+' '+enemy.name+'倒下了。');
+    apply(enemy.reward);
+    enter(enemy.win,messages[0]+' '+enemy.name+'倒下了。'+(enemy.rewardText?' '+enemy.rewardText:''));
     render('scene');
     return;
   }
@@ -602,6 +643,7 @@ function meter(value, max, label) {
 
 function renderSide() {
   const c = heroClass();
+  $('healthHUD').textContent='生命 '+state.hp+'/'+c.hp;
   $('stats').innerHTML = '<h2>角色状态</h2><div class="profile"><span class="crest" aria-hidden="true" style="--tint:'+c.tint+'">'+c.glyph+'</span><div><strong>'+esc(state.name)+'</strong><small>'+c.name+' · 护甲 '+c.ac+'</small></div></div>'+
     '<div class="meter-label"><span>生命</span><strong>'+state.hp+' / '+c.hp+'</strong></div>'+meter(state.hp,c.hp,'你的生命')+
     '<div class="resource"><span>治疗药水</span><strong>'+state.potions+'</strong></div><div class="resource"><span>灵感</span><strong>'+state.inspiration+'</strong></div><div class="resource"><span>职业绝招</span><strong>'+state.charge+' / 1</strong></div>'+
@@ -667,6 +709,7 @@ function choicesList(title) {
 }
 
 function render(reason) {
+  state.dialoguePage ??= 0;
   save();
   const scene = SCENES[state.scene];
   const body = $('sceneBody');
@@ -676,9 +719,15 @@ function render(reason) {
   $('banner').dataset.chapter = state.chapter;
   $('location').textContent = CHAPTERS[state.chapter-1][0]+' / '+CHAPTERS[state.chapter-1][2];
   $('sceneTitle').textContent = scene.title;
-  const prose = typeof scene.text === 'function' ? scene.text(state) : scene.text;
-  body.innerHTML = (state.battle?'':'<div class="prose">'+prose.map(line=>'<p>'+esc(line)+'</p>').join('')+'</div>')+(state.notice?'<p class="notice">'+esc(state.notice)+'</p>':'');
-  if (scene.ending) {
+  const reading=storyIsOpen();
+  body.replaceChildren();
+  const screen=$('worldScreen');
+  screen.toggleAttribute('data-dock',reading||!!state.battle||!!state.roll||!!scene.ending);
+  screen.toggleAttribute('data-combat',!!state.battle);
+  $('storyToggle').hidden=reading||!!state.battle||!!state.roll;
+  if (reading) {
+    renderStoryPage(body);
+  } else if (scene.ending) {
     const end = document.createElement('section');
     end.className = 'ending';
     end.innerHTML = '<p>'+scene.ending+' · '+esc(state.name)+' · '+heroClass().name+'</p><div class="actions"></div>';
@@ -707,11 +756,13 @@ function render(reason) {
   }
   syncWorld();
   renderSide();
-  if (!$('assistantPanel').hidden && reason === 'scene') {
+  if (!$('assistantPanel').hidden && (reason === 'scene'||reason === 'dialogue')) {
     $('assistantInput').focus({preventScroll:true});
     return;
   }
-  if (reason === 'scene') {
+  if (reason === 'dialogue') {
+    (body.querySelector('.story-next')||$('sceneTitle')).focus({preventScroll:true});
+  } else if (reason === 'scene') {
     $('sceneTitle').focus({preventScroll:true});
     window.scrollTo(0,0);
   } else if (reason === 'roll' || reason === 'battle') {
@@ -754,10 +805,13 @@ $('continueButton').addEventListener('click', () => {
 });
 $('menuButton').addEventListener('click',menu);
 $('helpButton').addEventListener('click', () => $('help').showModal());
-$('clues').addEventListener('click', event => {
-  if (!event.target.closest('#journalButton') || !state) return;
+function openJournal() {
+  if (!state) return;
   $('journalBody').innerHTML = '<ol class="side-list">'+state.log.slice().reverse().map(([title,detail])=>'<li><b>'+esc(title)+'</b>'+esc(detail)+'</li>').join('')+'</ol>';
   $('journal').showModal();
+}
+$('clues').addEventListener('click', event => {
+  if (event.target.closest('#journalButton')) openJournal();
 });
 document.addEventListener('keydown', event => {
   if (!state || event.repeat || event.altKey || event.ctrlKey || event.metaKey || document.querySelector('dialog[open]') || event.target.closest('input,textarea,[contenteditable]')) return;
@@ -790,6 +844,7 @@ const sceneAreas = {
 const positionsByScene = {square:{archive:0,quay:1,stairs:2},bell:{call:0,echo:1,bargain:2},bellBack:{call:0,echo:1,bargain:2},
   ada:{square:2},seal:{square:2},ledger:{square:2},scraps:{square:2},dockSafe:{square:0},dockHurt:{square:0},
   norn:{bellPass:0},bellPass:{bell:1}};
+const encounterPins={hound:[72,186],grasp:[405,134],acolyte:[96,153],ringer:[409,129]};
 const heroColors = {
   fighter:['#8d3d35','#c2694e','#e2a779','#aaa5a1','#333845'],
   rogue:['#365346','#648367','#c99877','#98aba2','#2c3439'],
@@ -1187,6 +1242,10 @@ function person(g,x,y,colors,{stride=0,face=1,job='',ghost=false,size=1,directio
 }
 
 function creature(g,id,x,y,t,flash) {
+  if(id==='hound'||id==='grasp'||id==='acolyte'||id==='ringer') {
+    drawRoadEnemy(g,id,x,y,t,flash);
+    return;
+  }
   const bob=Math.sin(t*2.6)*2;
   g.save();
   g.translate(Math.round(x),Math.round(y+bob));
@@ -1309,15 +1368,16 @@ function syncWorld() {
   held.clear();
   markers=[];
   mapTargets.replaceChildren();
-  const exploring=!state.battle&&!state.roll&&!SCENES[state.scene].ending;
+  const reading=storyIsOpen();
+  const exploring=!reading&&!state.battle&&!state.roll&&!SCENES[state.scene].ending;
   worldScreen.toggleAttribute('data-explore',exploring);
   $('worldArea').textContent=areas[area].name;
-  $('worldMode').textContent=state.battle?'战斗 · 第 '+state.battle.round+' 回合':state.roll?'D20 检定':SCENES[state.scene].ending?'尾声':'探索';
-  worldHint.textContent=state.battle?state.battle.round%2===0?'敌人正在蓄力 · 可防御减伤':'使用下方战斗指令':state.roll?'在下方接受结果或消耗灵感重掷':exploring?'WASD / 方向键移动 · E 互动 · 可点标记':'雾钟镇的最后一响';
+  $('worldMode').textContent=state.battle?'战斗 · 第 '+state.battle.round+' 回合':state.roll?'D20 检定':SCENES[state.scene].ending?'尾声':reading?'对话':'探索';
+  worldHint.textContent=state.battle?state.battle.round%2===0?'敌人正在蓄力 · 可防御减伤':'使用战斗指令':state.roll?'接受结果或消耗灵感重掷':exploring?'WASD / 方向键移动 · E 互动 · 可点标记':reading?'空格 · 下一句':'';
   if(!exploring) return;
   for(const [index,option] of currentOptions().entries()) {
     const slot=positionsByScene[state.scene]?.[option.to||option.enemy]??index;
-    const [x,y]=areas[area].slots[slot];
+    const [x,y]=encounterPins[option.enemy]||areas[area].slots[slot];
     const pin=document.createElement('button');
     pin.className='map-pin';
     pin.type='button';
@@ -1325,8 +1385,9 @@ function syncWorld() {
     pin.style.top=(y-26)/HEIGHT*100+'%';
     pin.setAttribute('aria-label','探索：'+option.title);
     pin.title=option.title;
+    pin.toggleAttribute('data-enemy',!!option.enemy);
     pin.innerHTML='<span><strong>'+(index+1)+'</strong></span>';
-    const target={x,y,pin,index,title:option.title};
+    const target={x,y,pin,index,title:option.title,enemy:option.enemy};
     pin.addEventListener('click',()=>{
       if(route) route.pin.removeAttribute('aria-busy');
       if(reducedMotion) activateMarker(target);
@@ -1426,6 +1487,9 @@ function drawWorld(now,elapsed) {
     if(area==='stairs') extras.push(['norn',247,165]);
     if(area==='bell') extras.push(['eve',338,170]);
     const figures=[...extras.map(([id,x,y])=>({x,y,id})),player].sort((first,second)=>first.y-second.y);
+    for(const {x,y,enemy} of markers) if(encounterPins[enemy]) {
+      g.save();g.translate(x,y);g.scale(.41,.41);creature(g,enemy,0,0,t,false);g.restore();
+    }
     for(const figure of figures) {
       if(figure===player) person(g,player.x,player.y,heroColors[state.classId],{stride:player.walk&&!reducedMotion?Math.round(Math.sin(t*21)*2):0,face:player.direction==='side'?player.face:1,job:state.classId,direction:player.direction,size:1.43});
       else person(g,figure.x,figure.y,actorColors[figure.id],{job:figure.id,face:-1,ghost:figure.id==='eve',size:1.21});
@@ -1734,6 +1798,45 @@ function detailCreature(g,id,eye,t) {
     }
     g.restore();
   }
+}
+
+function drawRoadEnemy(g,id,x,y,t,flash) {
+  g.save();g.translate(x,y+Math.sin(t*3)*1.5);
+  oval(g,0,0,36,7,'#080e18aa');
+  const edge=flash?'#fff0cd':'#9cb4a7';
+  if(id==='hound') {
+    facet(g,'#313a48',-39,-6,-37,-22,-48,-28,-38,-30,-31,-27,-23,-33,-5,-31,1,-38,13,-48,17,-38,24,-47,27,-33,36,-29,37,-23,25,-18,19,-20,14,-13,17,-2,9,0,6,-13,-10,-16,-14,-3,-22,0,-21,-13,-30,-14,-33,-2);
+    facet(g,'#646e76',-32,-24,-23,-31,-7,-29,5,-38,12,-40,18,-33,14,-24,3,-22,-11,-24,-23,-19);
+    facet(g,'#4a535f',9,-36,18,-37,24,-33,32,-28,36,-27,32,-23,24,-22,18,-27);
+    pixel(g,26,-30,3,1.5,'#ffc476');pixel(g,32,-24,3,1,edge);
+    rim(g,[-36,-22,-24,-25,-11,-25,3,-28],'#b4b4a972',1.5);
+  } else if(id==='grasp') {
+    for(let index=0;index<7;index++) {
+      const X=-33+index*11;
+      const lift=12+index%3*7+Math.sin(t*4+index)*4;
+      rim(g,[X,-1,X-7,-11,X+2,-lift-8,X+10,-lift-3,X+7,-lift],'#263b46',7);
+      rim(g,[X,-1,X-7,-11,X+2,-lift-8,X+10,-lift-3,X+7,-lift],'#7b9a8e',3);
+    }
+    facet(g,'#354a50',-24,-6,-22,-21,-12,-43,5,-51,23,-42,27,-18,23,-5);
+    facet(g,'#658779',-17,-23,-11,-40,5,-46,20,-36,13,-25,5,-30,-7,-26);
+    rim(g,[-19,-9,-14,-20,9,-27,25,-22],'#ad9a6c',3);
+    pixel(g,-9,-34,5,2,edge);pixel(g,8,-34,5,2,edge);
+  } else {
+    const ringer=id==='ringer';
+    facet(g,ringer?'#383342':'#323b3c',-28,-2,-26,-34,-20,-58,-8,-65,6,-66,21,-51,28,-29,29,-2,18,-5,12,0,-3,-6,-12,0);
+    facet(g,ringer?'#77565c':'#58645f',-24,-25,-16,-53,-7,-60,4,-61,17,-48,20,-35,10,-33,2,-43,-9,-38);
+    facet(g,'#a88052',-15,-46,-10,-59,0,-63,10,-57,13,-46,6,-38,-6,-38);
+    facet(g,'#504447',-11,-47,-7,-57,0,-59,8,-53,8,-44,2,-40,-5,-41);
+    pixel(g,-7,-50,4,1.5,edge);pixel(g,3,-50,4,1.5,edge);
+    rim(g,[-22,-36,0,-28,20,-36],'#b79d72',2);
+    if(ringer) bellShape(g,28,-34,2.55,'#ad8457');
+    else {
+      rim(g,[34,-3,29,-31,25,-63],'#a68463',2.5);
+      facet(g,'#b3b1a1',21,-60,21,-75,28,-68,28,-60);
+    }
+  }
+  if(flash) glow(g,0,-25,42,'#ffe1a48b');
+  g.restore();
 }
 
 function rim(g,points,color,width=.7) {
@@ -2051,6 +2154,10 @@ function assistantReply(input) {
   if(/(角色状态|生命|血量|还剩多少|^状态$|^职业$)/.test(phrase)) {
     return state.name+'，'+heroClass().name+'。生命 '+state.hp+'/'+heroClass().hp+'，治疗药水 '+state.potions+' 瓶，灵感 '+state.inspiration+' 点，绝招剩余 '+state.charge+' 次。';
   }
+  if(storyIsOpen()) {
+    if(/^(继续|下一句|下一页)$/.test(phrase)) { advanceStory(); return '已推进对话。'; }
+    return '先听完这段对话，再选择行动。也可以说「继续」。';
+  }
 
   const labelFor = button => button.querySelector('b')?.textContent||button.textContent.trim().replace(/\s*→$/,'');
   const actionLabels = () => keyActions.map((button,index)=>(index+1)+'．'+labelFor(button)+(button.disabled?'（暂不可用）':'')).join('\n');
@@ -2158,6 +2265,71 @@ if(Recognition&&window.isSecureContext) {
     }
   });
 }
+
+
+const dialogueSpeakers = {
+  inn:[null,'eve','ada'],ada:[null,'ada'],archive:[null,'clerk'],dockSafe:['ada','ada'],dockHurt:['ada',null],
+  norn:[null,'norn','norn'],bell:[null,'eve',null],call:[null,'eve'],bargain:[null,'eve'],aftermath:['eve',null]
+};
+const speakers = {eve:'伊芙',ada:'艾妲',norn:'诺恩',clerk:'档案官'};
+
+function storyPages() {
+  const scene=SCENES[state.scene];
+  const lines=typeof scene.text==='function'?scene.text(state):scene.text;
+  const pages=lines.map((text,index)=>({text,speaker:dialogueSpeakers[state.scene]?.[index]}));
+  if(state.notice) pages.unshift({text:state.notice});
+  return pages;
+}
+
+function advanceStory() {
+  if(!storyIsOpen()) return;
+  state.dialoguePage++;
+  render('dialogue');
+}
+
+function storyIsOpen() {
+  return state&&!state.roll&&!state.battle&&state.dialoguePage<storyPages().length;
+}
+
+function renderStoryPage(body) {
+  const pages=storyPages();
+  const {text,speaker}=pages[state.dialoguePage];
+  const card=document.createElement('section');
+  card.className='rpg-dialogue';
+  const name=speakers[speaker];
+  if(name) {
+    const portrait=document.createElement('canvas');
+    portrait.width=76;
+    portrait.height=76;
+    portrait.className='dialogue-portrait';
+    portrait.setAttribute('aria-hidden','true');
+    const g=portrait.getContext('2d');
+    if(g) {
+      glow(g,36,35,37,'#b997686c');
+      person(g,36,104,actorColors[speaker],{job:speaker,size:3.05,direction:'front'});
+    }
+    card.append(portrait);
+  }
+  const content=document.createElement('div');
+  content.className='line-content';
+  content.innerHTML='<div class="speaker">'+(name||'旁白')+'</div><p>'+esc(text)+'</p>';
+  card.append(content);
+  const actions=document.createElement('div');
+  actions.className='line-actions';
+  addButton(actions,'<button class="primary story-next" type="button">继续 <span aria-hidden="true">▾</span></button>',advanceStory,false);
+  if(pages.length-state.dialoguePage>1) addButton(actions,'<button class="ghost story-skip" type="button">略过</button>',()=>{state.dialoguePage=pages.length;render('dialogue');},false);
+  body.append(card,actions);
+  announce((name?name+'。':'')+text);
+}
+
+$('storyToggle').addEventListener('click',()=>{state.dialoguePage=0;render('dialogue');});
+$('characterButton').addEventListener('click',()=>$('character').showModal());
+$('worldJournal').addEventListener('click',openJournal);
+document.addEventListener('keydown',event=>{
+  if(event.repeat||event.altKey||event.ctrlKey||event.metaKey||event.key!==' '||document.querySelector('dialog[open]')||event.target.closest('input,textarea,button,[contenteditable]')||!storyIsOpen()) return;
+  event.preventDefault();
+  advanceStory();
+});
 
 </script>
 </body>
